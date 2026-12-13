@@ -6,8 +6,8 @@
 ## ℹ️ **About me**
 <br>
 
-- I'm currently finishing my last semester for my bachelor's degree in computer science 
-- I’m currently open for an Intern or a new job opportunity, this is [my resume](https://drive.google.com/file/d/1ClfQdKrv_GFwIlDOqHMqWo5OY5oFNErq/view?usp=drivesdk)
+- I have already received my degree in Computer Systems Engineering. 
+- I’m currently open for a new job opportunity, this is [my resume](https://drive.google.com/file/d/1ClfQdKrv_GFwIlDOqHMqWo5OY5oFNErq/view?usp=drivesdk)
 
 <br><br>
 
